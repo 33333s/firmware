@@ -1,4 +1,4 @@
-# Only encrypted firmware (*.enc), the documents, the folder markers and the
+# Only encrypted firmware (*.enc), the signed boot manifests of mu5252-release (*.p7), the documents, the folder markers and the
 # screenshots (screenshots/<device>/*.png) belong in this repository.  Plain
 # images, packages and keys are never committed.
 *
@@ -11,5 +11,6 @@
 !*/*.enc
 !screenshots/**/*.png
 !mu5250-release/mirror/*.enc
+!mu5252-release/*.p7
 !store/*/.gitkeep
 !store/*/*.enc
